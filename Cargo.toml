@@ -7,3 +7,4 @@ version = "0.2.2"
 edition = "2024"
 rust-version = "1.99"
 publish = false
+license = "0BSD"  # LICENSE and LICENSE.md at the repository's root (D21)
